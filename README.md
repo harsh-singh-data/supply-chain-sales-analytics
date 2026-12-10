@@ -1,0 +1,41 @@
+# Supply-chain & sales analytics – case studies
+
+> Analyses I ran at Sundrop Brands (Sundrop, Act II, Del Monte). Company data stays private; each case gives the question, the method and the result. [`route_solver.py`](route_solver.py) is a runnable, standalone version of one of the methods.
+
+## Run the demo
+```bash
+pip install ortools        # optional, for the comparison line
+python route_solver.py
+```
+```
+nearest neighbour :   207.2 km
+2-opt + Or-opt    :   192.2 km  (0.17 s)
+OR-Tools (GLS 5s) :   192.2 km
+```
+On a 25-shop day (a typical beat) the hand-written 2-opt + Or-opt search with random restarts finds the same route as Google OR-Tools in a fraction of the time. In production it priced **all-India field-sales beats in 36 s** and matched OR-Tools **within 1% on 308 of 311 days**.
+
+## Demand & lost sales
+| Question | Method | Result |
+|---|---|---|
+| Can we forecast quick-commerce demand better than the account team? | SKU × depot model on billed demand, walk-forward backtest on unseen months | **22.3% WAPE vs 27.7%** for the team's plan |
+| Why did we lose Blinkit orders – no stock, or no demand plan? | Consumed the demand plan by ordered qty, line by line | **₹2.04 Cr** of lost orders split **65% supply / 35% demand** |
+| Do buyers stop ordering after we miss supply? | Ranked repeat-PO demand by DC × SKU | **579 pairs (₹1.65 Cr / month)** that stopped ordering after a miss |
+| Where does secondary sell-out run without primary billing? | Matched 28.9 L field order lines to ERP billing at the 7-level SKU key | **4,896 distributor × SKU gaps (₹6.3 Cr)**; 76% traced to stock billed to a neighbour in the same territory |
+| Which distributors carry the most money at stake? | Lost SKUs, dormancy and peer gaps, valued in ₹ | **1,727 distributors** ranked for the sales team |
+| Is the channel map hiding sales? | Made a 67-area business map the authority for region and channel | **₹3 Cr of vending sales** surfaced from the wrong channels |
+
+## Logistics & inventory
+| Question | Method | Result |
+|---|---|---|
+| Is freight a cost or an investment? | 15 months of plant-to-depot haul, tied to sell-through | **93% of freight earned back** once the stock sells |
+| Why did haul cost per tonne rise 39%? | Split lane costs into plant mix vs depot allocation | **60% plant shift, 40% depot allocation** |
+| Can snack trucks run fuller? | Weight vs volume fill by lane | **49% → 73%** fill by co-loading raw material, zero capex |
+| Is the published fill rate right? | Rebuilt it from ERP lines, fixed the cancelled-qty denominator | Exposed a **~20-point overstatement** (gross 75–84% vs net 99%) |
+| How much stock covers the demand plan, per channel? | Value-weighted coverage index per depot × SKU × channel, with ERP reservations given back only to their own channel | **5,100+ ranked action lines, ₹16.6 Cr** for the sales team to sell |
+
+## Field-force analytics
+| Question | Method | Result |
+|---|---|---|
+| Are travel claims real? | Phone GPS of every call vs the shop pin, 300 m rule plus walking-distance checks | **2,108 off-site calls on 286 of 450 rep-days** flagged |
+| What should travel pay be? | GPS check-ins → road km, with suspect days held | **204 reps (₹11.9 L / month)** priced, **21%** of suspect days held for review |
+| How far apart are a rep's beats? | Browser route scraper packing 9 legs per route, each leg checked against the total | **15,907 beat pairs** for 387 reps, **0 missing**, ~3x faster than pair-by-pair |
