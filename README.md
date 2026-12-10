@@ -39,3 +39,17 @@ On a 25-shop day (a typical beat) the hand-written 2-opt + Or-opt search with ra
 | Are travel claims real? | Phone GPS of every call vs the shop pin, 300 m rule plus walking-distance checks | **2,108 off-site calls on 286 of 450 rep-days** flagged |
 | What should travel pay be? | GPS check-ins → road km, with suspect days held | **204 reps (₹11.9 L / month)** priced, **21%** of suspect days held for review |
 | How far apart are a rep's beats? | Browser route scraper packing 9 legs per route, each leg checked against the total | **15,907 beat pairs** for 387 reps, **0 missing**, ~3x faster than pair-by-pair |
+
+<!--AUTO-->
+## All results
+- Cut quick-commerce forecast error to **22.3% WAPE vs 27.7%** for the team's plan by backtesting a new formula
+- Split **₹2.04 Cr** of lost Blinkit orders into **65% supply vs demand** by consuming the plan by ordered qty
+- Found **579 DC x SKU pairs (₹1.65 Cr/month)** that stopped ordering after a supply miss by ranking E-Com repeat-PO demand
+- Found **4,896 distributor x SKU gaps (₹6.3 Cr)** where secondary booked 3 months running with no primary, by matching 28.9 L Bizom order lines to ERP billing at the 7-level SKU key; traced **76% (₹4.8 Cr)** to stock billed to other distributors in the same territory across **212 territories**; joined distributor closing stock (1.89 L ERP inventory rows) to flag **1,465 gaps** where the distributor already holds stock
+- Ranked **1,727 distributors** by **₹at stake** (lost SKUs, dormant, peer gaps) by building the DARE board
+- Showed **93% of freight is earned back** once stock sells by modelling **15 months** of plant-to-depot haul
+- Explained a **+39% haul-per-tonne rise** as **60% plant shift, 40% depot allocation** by splitting lane costs
+- Found a **zero-capex** way to lift snack truck fill **from 49% to 73%** by weight by co-loading raw material
+- Traced every short line to **SKU and depot** across **4 channels, 24 depots** by building fill-rate/OTIF boards; Excel adds **Volume (MT)** from per-SKU weights (Dec-26: 160.8 MT ordered, 143.6 MT billed)
+- Automated **₹34.8 Cr** of primary + secondary freight (**4.8% of sales**, Apr-Nov 26) into a nightly Oracle pull and decision board, tying **99.4% of 32k trucks** to the rupee against supply chain's manual files *(in progress)*
+<!--/AUTO-->
