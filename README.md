@@ -46,7 +46,7 @@ On a 25-shop day (a typical beat) the hand-written 2-opt + Or-opt search with ra
 - Split **₹2.04 Cr** of lost Blinkit orders into **65% supply vs demand** by consuming the plan by ordered qty
 - Found **579 DC x SKU pairs (₹1.65 Cr/month)** that stopped ordering after a supply miss by ranking E-Com repeat-PO demand
 - Found **4,896 distributor x SKU gaps (₹6.3 Cr)** where secondary booked 3 months running with no primary, by matching 28.9 L Bizom order lines to ERP billing at the 7-level SKU key; traced **76% (₹4.8 Cr)** to stock billed to other distributors in the same territory across **212 territories**; joined distributor closing stock (1.89 L ERP inventory rows) to flag **1,465 gaps** where the distributor already holds stock
-- Ranked **1,727 distributors** by **₹at stake** (lost SKUs, dormant, peer gaps) by building the DARE board
+- Ranked **1,727 distributors** by **rupees at stake** (lost SKUs, dormant, peer gaps) by building the DARE board
 - Showed **93% of freight is earned back** once stock sells by modelling **15 months** of plant-to-depot haul
 - Explained a **+39% haul-per-tonne rise** as **60% plant shift, 40% depot allocation** by splitting lane costs
 - Found a **zero-capex** way to lift snack truck fill **from 49% to 73%** by weight by co-loading raw material
