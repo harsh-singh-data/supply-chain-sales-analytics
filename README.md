@@ -50,6 +50,6 @@ On a 25-shop day (a typical beat) the hand-written 2-opt + Or-opt search with ra
 - Showed **93% of freight is earned back** once stock sells by modelling **15 months** of plant-to-depot haul
 - Explained a **+39% haul-per-tonne rise** as **60% plant shift, 40% depot allocation** by splitting lane costs
 - Found a **zero-capex** way to lift snack truck fill **from 49% to 73%** by weight by co-loading raw material
-- Traced every short line to **SKU and depot** across **4 channels, 24 depots** by building fill-rate/OTIF boards; Excel adds **Volume (MT)** from per-SKU weights (Dec-26: 160.8 MT ordered, 143.6 MT billed)
+- Traced every short line to **SKU and depot** across **4 channels, 24 depots** by building fill-rate/OTIF boards; Excel adds **Volume (MT)** from per-SKU weights (Dec-26: 160.8 MT ordered, 143.6 MT billed); added a **day-wise view** splitting the running month into **31 daily fill rates** that add up exactly to the month (Dec-26: 49,147 of 65,217 cases, 75.4%)
 - Automated **₹34.8 Cr** of primary + secondary freight (**4.8% of sales**, Apr-Nov 26) into a nightly Oracle pull and decision board, tying **99.4% of 32k trucks** to the rupee against supply chain's manual files *(in progress)*
 <!--/AUTO-->
